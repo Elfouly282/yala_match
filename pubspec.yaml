@@ -93,6 +93,29 @@ dev_dependencies:
   build_runner: ^2.4.0
   flutter_gen_runner: ^5.4.0
   flutter_launcher_icons: "^0.14.4"
+  flutter_flavorizr: ^2.5.0
+
+flavorizr:
+  app:
+    android:
+      flavorDimensions: "app"
+  flavors:
+    admin:
+      app:
+        name: "Yala Match Admin"
+      android:
+        applicationId: "app.yalamatch.yala_match.admin"
+        flavorDimension: "app"
+      ios:
+        bundleId: "app.yalamatch.yala-match.admin"
+    user:
+      app:
+        name: "Yala Match"
+      android:
+        applicationId: "app.yalamatch.yala_match.user"
+        flavorDimension: "app"
+      ios:
+        bundleId: "app.yalamatch.yala-match.user"
 
 flutter_launcher_icons:
   android: "launcher_icon"
