@@ -8,12 +8,12 @@ android.apply {
     productFlavors {
         create("admin") {
             dimension = "app"
-            applicationId = "app.yalamatch.yala_match.admin"
+            applicationId = "app.yalamatch.admin"
             resValue(type = "string", name = "app_name", value = "Yala Match Admin")
         }
         create("user") {
             dimension = "app"
-            applicationId = "app.yalamatch.yala_match.user"
+            applicationId = "app.yalamatch"
             resValue(type = "string", name = "app_name", value = "Yala Match")
         }
     }

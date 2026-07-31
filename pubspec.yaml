@@ -104,7 +104,7 @@ flavorizr:
       app:
         name: "Yala Match Admin"
       android:
-        applicationId: "app.yalamatch.yala_match.admin"
+        applicationId: "app.yalamatch.admin"
         flavorDimension: "app"
       ios:
         bundleId: "app.yalamatch.yala-match.admin"
@@ -112,10 +112,10 @@ flavorizr:
       app:
         name: "Yala Match"
       android:
-        applicationId: "app.yalamatch.yala_match.user"
+        applicationId: "app.yalamatch"
         flavorDimension: "app"
       ios:
-        bundleId: "app.yalamatch.yala-match.user"
+        bundleId: "app.yalamatch"
 
 flutter_launcher_icons:
   android: "launcher_icon"
